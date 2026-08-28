@@ -1,5 +1,5 @@
-// Contained e2e defect for John's repair-lane bind.
-// add() subtracts. The matching test expects a sum.
+// Contained e2e target for John's repair lane.
+// The matching test requires standard addition semantics.
 export function add(a, b) {
-  return a - b
+  return a + b
 }
